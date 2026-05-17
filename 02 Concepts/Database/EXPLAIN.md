@@ -84,10 +84,11 @@ explain select * from tb_user where phone = '17799990015';
 ## 相关笔记
 - [[覆盖索引与回表]]
 - [[MySQL 最左前缀法则]]
+- [[MySQL 慢查询]]
+- [[SQL 优化]]
 
 ## 我的理解
 EXPLAIN 是 SQL 优化的显微镜。没有执行计划就谈优化，基本是在猜。
 
 ## 待补充
 - [ ] 补充 type 从好到差的完整含义。
-

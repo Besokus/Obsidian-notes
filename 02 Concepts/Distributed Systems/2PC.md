@@ -60,7 +60,7 @@ YES / NO
 
 ```text
 Phase1：所有参与者 YES 并锁住资源（进入 PREPARED）
-协调者在发出 Phase2 决策前宕机/分区
+协调者在发出 Phase2 决策前宕机/网络分区
 参与者不知道最终是 COMMIT 还是 ROLLBACK
 => 为了 Safety，只能阻塞等待协调者恢复
 ```

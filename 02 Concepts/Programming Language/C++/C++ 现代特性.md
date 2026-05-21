@@ -1,4 +1,4 @@
----
+﻿---
 type: concept
 domain: programming-language
 tags: [cpp, cpp11, move-semantic, template, cast, feature]
@@ -94,7 +94,8 @@ updated: 2026-05-14
 
 ## 相关笔记
 
-- [[C++ 面向对象]] — 虚函数、多态
-- [[C++ 内存管理]] — 智能指针（C++11）
-- [[C++ 关键字与语法]] — nullptr、const
-- [[C++ 线程同步]] — mutex、condition_variable（C++11 引入）
+- [[C++/C++ 面向对象]] — 虚函数、多态
+- [[C++/C++ 内存管理]] — 智能指针（C++11）
+- [[C++/C++ 关键字与语法]] — nullptr、const
+- [[C++/C++ 线程同步]] — mutex、condition_variable（C++11 引入）
+

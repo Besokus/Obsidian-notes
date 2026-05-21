@@ -1,4 +1,4 @@
----
+﻿---
 type: concept
 domain: programming-language
 tags: [cpp, memory, smart-pointer, raii, heap, stack]
@@ -88,6 +88,7 @@ MyString(const MyString& other) {
 
 ## 相关笔记
 
-- [[C++ 面向对象]] — 类、虚函数
-- [[C++ 关键字与语法]] — static、指针与引用
-- [[C++ 线程同步]] — shared_ptr 线程安全
+- [[C++/C++ 面向对象]] — 类、虚函数
+- [[C++/C++ 关键字与语法]] — static、指针与引用
+- [[C++/C++ 线程同步]] — shared_ptr 线程安全
+

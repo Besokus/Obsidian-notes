@@ -1,4 +1,4 @@
----
+﻿---
 type: concept
 domain: programming-language
 tags: [cpp, mutex, condition-variable, atomic, synchronization]
@@ -97,3 +97,4 @@ while (!condition) {
 
 - [[C++ 线程基础与管理]] — 线程的创建、生命周期、调试
 - [[死锁]] — 死锁的条件与避免
+

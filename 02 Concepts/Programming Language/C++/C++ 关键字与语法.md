@@ -1,4 +1,4 @@
----
+﻿---
 type: concept
 domain: programming-language
 tags: [cpp, keyword, static, const, pointer, reference, define]
@@ -119,5 +119,6 @@ inline 只是对编译器的请求，复杂函数（循环、过多条件）可�
 
 ## 相关笔记
 
-- [[C++ 内存管理]] — new/delete、智能指针
-- [[C++ 现代特性]] — nullptr、auto、右值引用
+- [[C++/C++ 内存管理]] — new/delete、智能指针
+- [[C++/C++ 现代特性]] — nullptr、auto、右值引用
+

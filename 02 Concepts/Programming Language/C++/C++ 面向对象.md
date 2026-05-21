@@ -1,4 +1,4 @@
----
+﻿---
 type: concept
 domain: programming-language
 tags: [cpp, oop, virtual, polymorphism, inheritance]
@@ -85,6 +85,7 @@ a->speak();  // 通过 vptr 找到 Dog 类的 vtable，调用 Dog::speak()
 
 ## 相关笔记
 
-- [[C++ 内存管理]] — RAII、智能指针
-- [[C++ 关键字与语法]] — static、const、引用
-- [[C++ 现代特性]] — 移动语义、智能指针
+- [[C++/C++ 内存管理]] — RAII、智能指针
+- [[C++/C++ 关键字与语法]] — static、const、引用
+- [[C++/C++ 现代特性]] — 移动语义、智能指针
+

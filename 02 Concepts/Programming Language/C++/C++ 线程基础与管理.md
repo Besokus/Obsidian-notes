@@ -1,4 +1,4 @@
----
+﻿---
 type: concept
 domain: programming-language
 tags: [cpp, thread, multithreading, raii]
@@ -76,3 +76,4 @@ C++ 中一个线程崩溃（触发无法处理的错误）**会导致整个进�
 - [[C++ 线程同步]] — 锁、条件变量、原子操作
 - [[死锁]] — 死锁的条件与避免（OS 视角）
 - [[线程池]] — OS 视角的线程池原理
+

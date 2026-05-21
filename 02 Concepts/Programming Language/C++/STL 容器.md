@@ -1,4 +1,4 @@
----
+﻿---
 type: concept
 domain: programming-language
 tags: [cpp, stl, container, vector, map, set]
@@ -82,3 +82,4 @@ updated: 2026-05-14
 ## 相关笔记
 
 - [[迭代器]] — 容器遍历与迭代器失效
+

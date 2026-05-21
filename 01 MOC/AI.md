@@ -16,7 +16,6 @@ aliases:
 ## 快速定位（我来这里想做什么）
 - 我想用 AI 提升开发效率（Vibe Coding）：`[[02 Concepts/AI/Vibe Coding 实战最佳实践|Vibe Coding 实战最佳实践]]`
 - 我想把 AI 接入真实开发流程：`[[02 Concepts/AI/AI 稳定开发流水线|AI 稳定开发流水线]]`
-- 我想搭建/优化 RAG：`[[02 Concepts/AI/RAG 工作流程（工程版）|RAG 工作流程（工程版）]]`
 - 我想做 Agent：`[[Agent 基础]]`、`[[工具调用]]`、`[[规划与执行]]`、`[[记忆与上下文]]`
 - 我想做知识库 / RAG：`[[RAG]]`、`[[Embedding]]`、`[[检索与重排]]`
 - 我想做评估与观测：`[[评估（Evals）]]`、`[[观测与回放]]`
@@ -33,7 +32,6 @@ aliases:
 ## 当前重点
 - `[[02 Concepts/AI/Vibe Coding 实战最佳实践|Vibe Coding 实战最佳实践]]`
 - `[[02 Concepts/AI/AI 稳定开发流水线|AI 稳定开发流水线]]`
-- `[[02 Concepts/AI/RAG 工作流程（工程版）|RAG 工作流程（工程版）]]`
 
 ## 关联入口
 - `[[01 MOC/Backend|Backend]]`

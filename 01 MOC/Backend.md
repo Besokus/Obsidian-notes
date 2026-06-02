@@ -3,7 +3,7 @@ type: moc
 domain: backend
 tags: [backend, java, spring, web]
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2026-06-02
 current_focus: spring boot
 ---
 
@@ -25,7 +25,8 @@ current_focus: spring boot
 3. 最后按专题补齐中间件和分布式能力：缓存、消息队列、RPC、分布式事务。
 
 ## 当前内容
-- `[[02 Concepts/Backend/Spring Boot|Spring Boot]]`
+- `[[02 Concepts/Backend/Spring Boot|Spring Boot]]` — Java 生态框架，应用启动、装配、工程化主线
+- `[[02 Concepts/Backend/REST API & FastAPI|REST API & FastAPI]]` — REST 架构风格与 FastAPI 框架入门
 
 ## 重点主题
 - 框架启动与自动装配

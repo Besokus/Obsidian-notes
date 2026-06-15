@@ -26,11 +26,13 @@ current_focus: spring boot
 
 ## 当前内容
 - `[[02 Concepts/Backend/Spring Boot|Spring Boot]]` — Java 生态框架，应用启动、装配、工程化主线
+- [[02 Concepts/Backend/AOP]]— 面向切面编程，代理模式、切面、通知、织入
 - `[[02 Concepts/Backend/REST API & FastAPI|REST API & FastAPI]]` — REST 架构风格与 FastAPI 框架入门
 
 ## 重点主题
 - 框架启动与自动装配
 - Web 请求链路
+- AOP 与代理模式
 - 配置绑定与环境隔离
 - 事务与数据访问
 - 生产监控与运维入口

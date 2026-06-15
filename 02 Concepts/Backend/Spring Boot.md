@@ -40,6 +40,7 @@ aliases:
 ## 相关入口
 - `[[01 MOC/Backend|Backend]]`
 - `[[Java]]`
+- `[[AOP]]`
 - `[[数据库]]`
 - `[[Midware]]`
 - `[[分布式系统]]`
